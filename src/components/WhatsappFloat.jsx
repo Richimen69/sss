@@ -1,6 +1,3 @@
-import React from 'react'
-import { MessageCircle } from "lucide-react";
-
 function WhatsappFloat() {
     return (
         <a

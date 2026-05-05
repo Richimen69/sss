@@ -1,14 +1,5 @@
-import React from 'react'
-import { ArrowRight, MessageCircle, MapPin, Clock, Wrench, ShieldCheck } from "lucide-react"
+import { ArrowRight,ShieldCheck } from "lucide-react"
 
-const responseData = [
-    { label: "Lun", value: 75 },
-    { label: "Mar", value: 60 },
-    { label: "Mié", value: 85 },
-    { label: "Jue", value: 70 },
-    { label: "Vie", value: 92 },
-    { label: "Sáb", value: 55 },
-]
 const Hero = () => {
     return (
         <section className="relative overflow-hidden bg-brand-navy text-white">
@@ -69,13 +60,4 @@ const Hero = () => {
         </section>
     )
 }
-function StatCard({ label, value }) {
-    return (
-        <div className="rounded-lg border border-white/10 bg-brand-navy/40 p-4">
-            <p className="font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">{value}</p>
-            <p className="mt-1 text-xs text-white/65">{label}</p>
-        </div>
-    )
-}
-
 export default Hero

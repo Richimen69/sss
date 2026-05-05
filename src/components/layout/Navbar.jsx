@@ -1,4 +1,3 @@
-import React from 'react'
 import logo from "/Logosss.png";
 const navLinks = [
     { href: "#servicios", label: "Servicios" },

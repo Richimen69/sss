@@ -1,4 +1,4 @@
-import { MessageCircle, MapPin, Mail, Clock } from "lucide-react"
+import { MapPin, Mail, Clock } from "lucide-react"
 import { useContactForm } from "../../hooks/useContactForm"
 import { sileo } from "sileo";
 

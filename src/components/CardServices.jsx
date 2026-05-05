@@ -1,12 +1,8 @@
-import React from 'react'
-
-
 function CardServices({
     title,
     description,
     imageUrl,
     tags = [],
-    onQuoteClick,
     icon,
 }) {
     return (

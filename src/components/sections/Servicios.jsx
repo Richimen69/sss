@@ -1,4 +1,3 @@
-import React from 'react'
 import CardServices from '../CardServices'
 import { Cctv, Cog, EthernetPort, Code, LayoutTemplate, HousePlug  } from 'lucide-react'
 
